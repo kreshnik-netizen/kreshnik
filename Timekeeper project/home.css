@@ -1,0 +1,367 @@
+* {
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+
+.home:visited{
+    color: #f9706a;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+#media{
+    background-color: white;
+}
+
+.media{
+    display: flex;
+    justify-content: space-between;
+}
+
+.follow-media svg{
+    width: 15px;
+    margin-top: 16px;
+}
+
+.icon-media svg:hover{
+    fill: rgb(255, 148, 109);
+    cursor: pointer;
+}
+
+.follow-media{
+    display: flex;
+    gap: 10px;
+}
+
+.vertical-line{
+    height: 18px;
+    width: 3px;
+    background-color: black;
+    border-radius: 3px;
+    margin-top: 15px;
+}
+
+.Account{
+    display: flex;
+    gap: 8px;
+}
+
+.timekeeper{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+}
+
+.links-visited{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.links-visited a{
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.links-visited a:hover{
+    color: rgb(255, 148, 109);
+}
+
+.cart-shooping-icon{
+    margin-left:  88%;
+    width: 35px;
+    margin-top: 20px;
+    fill: black;
+}
+
+#clock{
+    background-image: url(img.ertan/clock.png);
+    padding-top: 250px;
+    padding-bottom: 250px;
+    background-position: right;
+}
+
+.clock-info h3{
+    font-size: 30px;
+}
+
+.clock-info h1{
+    font-size: 60px;
+}
+
+.clock-info p{
+    font-size: 22px;
+}
+
+.clock-info button{
+    border: none;
+    background-color: #f9706a;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    padding: 12px 25px;
+}
+
+.clock-info button:hover{
+    background-color: black;
+    cursor: pointer;
+}
+
+.card-line hr{
+    background-color: lightgray;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.card{
+    display: flex;
+    gap: 10px;
+}
+
+.card h3{
+    color: #f9706a;
+}
+
+.card img{
+    margin-top: 25px;
+}
+
+.short-line{
+    width: 60px;
+    height: 2px;
+    background-color: #f9706a;
+    margin-bottom: 30px;
+}
+
+.content-product{
+    display: flex;
+    padding: 15px;
+    border-right: 1px solid lightgrey;
+    border-bottom: 1px solid lightgrey;
+    border-left: 1px solid lightgrey;
+}
+
+.card-products{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.cart-svg{
+    margin-left: 80px;
+    margin-top: 18px;
+}
+
+.clock-about p{
+    margin-bottom: 70px;
+}
+
+.clock-about a{
+    text-decoration: none;
+    border: 1px solid #f9706a;
+    color: #f9706a;
+    padding: 12px 25px;
+}
+
+.clock-about a:hover{
+    background-color: #f9706a;
+    color: #fff;
+}
+
+.clock{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 100px;
+}
+
+.clock img{
+    margin-top: 15px;
+}
+
+.news-products{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.banner-cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 70px;
+    gap: 50px;
+}
+
+.featured-cards{
+    display: flex;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.products-featured{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.content-timer p{
+    color: #999;
+}
+
+.content-timer{
+    padding: 10px;
+    border-left: 1px solid lightgrey;
+    border-right: 1px solid lightgrey;
+    border-bottom: 1px solid lightgrey;
+}
+
+.content-timer h3{
+    margin-bottom: 20px;
+}
+
+.time{
+    color: #333;
+    margin-right: 5px;
+}
+
+.blogs-cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.blog{
+    padding: 15px;
+}
+
+.latest-blogs{
+    margin-bottom: 70px;
+}
+
+.about-menu{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    gap: 20px;
+}
+
+.fashion-content{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #333;
+}
+
+.menu a:hover{
+    color:#f9706a;
+}
+
+.usefull a{
+    text-decoration: none;
+    color: #333;
+}
+
+.usefull a:hover {
+    color: #f9706a;
+}
+
+.fashion-content{
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.fashion-content p{
+    color: #999;
+}
+
+.fashion{
+    color: #333;
+}
+
+.fashion:hover{
+    color: #f9706a;
+    cursor: pointer;
+}
+
+.time{
+    color: #333;
+}
+
+@media  screen and (min-width:700px) and (max-width:1000px) {
+    .media{
+       display: none;
+    }
+
+    .card-products{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .news-products{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .products-featured{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .blogs-cards{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-menu{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+
+@media screen and (max-width:700px) {
+    .media{
+       display: none;
+    }
+
+    .card-products{
+        grid-template-columns: 1fr;
+    }
+
+    .news-products{
+        grid-template-columns: 1fr;
+    }
+
+    .products-featured{
+        grid-template-columns: 1fr;
+    }
+
+    .blogs-cards{
+        grid-template-columns: 1fr;
+    }
+
+    .about-menu{
+        grid-template-columns: 1fr;
+    }
+
+    .clock{
+        grid-template-columns: 1fr;
+    }
+
+    .banner-cards{
+        grid-template-columns: 1fr;
+    }
+
+    .cards{
+        grid-template-columns: 1fr;
+    }
+}
